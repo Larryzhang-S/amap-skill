@@ -1,0 +1,9 @@
+{
+  "area": "武康路·安福路",
+  "center": { "name": "上海武康大楼", "city": "上海" },
+  "radius": 1100,
+  "theme": "noir1930",
+  "suspects": 3,
+  "seed": 1937,
+  "language": "zh-CN"
+}

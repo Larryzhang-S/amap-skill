@@ -1,0 +1,9 @@
+{
+  "area": "陆家嘴",
+  "center": { "name": "上海陆家嘴", "city": "上海" },
+  "radius": 1500,
+  "theme": "modern",
+  "suspects": 4,
+  "seed": 2026,
+  "language": "zh-CN"
+}

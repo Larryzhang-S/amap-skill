@@ -1,0 +1,30 @@
+{
+  "name": "amap-citymystery",
+  "version": "0.1.0",
+  "description": "此城有案 City Mystery：把真实街区生成一场可步行的实景推理案件——真实 POI 当线索点、AI 写案情、地图即剧本。",
+  "type": "module",
+  "main": "scripts/mystery.mjs",
+  "scripts": {
+    "start": "node scripts/mystery.mjs --input input/sample-mystery.json --output-dir output",
+    "mystery": "node scripts/mystery.mjs --input input/sample-mystery.json --output-dir output",
+    "mystery:modern": "node scripts/mystery.mjs --input input/sample-modern.json --output-dir output",
+    "serve": "node scripts/serve.mjs --dir output --port 8791"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "amap",
+    "高德",
+    "mystery",
+    "剧本杀",
+    "实景解谜",
+    "lbs",
+    "citywalk",
+    "openclaw",
+    "clawhub",
+    "skill"
+  ],
+  "author": "",
+  "license": "ISC"
+}
