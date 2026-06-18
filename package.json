@@ -25,6 +25,14 @@
     "clawhub",
     "skill"
   ],
-  "author": "",
-  "license": "ISC"
+  "author": "Larryzhang-S",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Larryzhang-S/amap-skill.git"
+  },
+  "homepage": "https://github.com/Larryzhang-S/amap-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Larryzhang-S/amap-skill/issues"
+  }
 }
